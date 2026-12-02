@@ -38,6 +38,8 @@ language_switch: /
 &#x1F525; 最新进展（2025至今）
 ------
 
+- <strong>2026-12</strong>：1 篇论文被 <strong>AAAI</strong> 录用。
+
 - <strong>2026-11</strong>：1 篇论文被 <strong>KDD</strong> 录用。
 
 - <strong>2026-09</strong>：1 篇论文被 <strong>TASL</strong> 录用。
@@ -77,7 +79,7 @@ language_switch: /
 | **NIPS**  | &#x2B50; |          |          |
 | **IJCAI** | &#x2B50; |          |          |
 | **VLDB**  | &#x2B50; |          |          |
-| **AAAI**  |          | &#x2B50; |          |
+| **AAAI**  |          | &#x2B50; |  &#x2B50;   |
 |  **WWW**  |          | &#x2B50; |          |
 | **ICML**  |          | &#x2B50; |          |
 |  **KDD**  |          | &#x2B50; | &#x2B50; |
@@ -121,55 +123,58 @@ language_switch: /
 &#x1F4DC; 其他论文
 ------
 
-1. [DSD-LLM: Enabling High-Fidelity 1-Bit Large Language Models via Differential Sparsity and Spectral-Decoupled Optimization]()  
+1. [Beyond Class-Uniform Condensation: Class-Adaptive Information Budgeting for Discriminative Graph Condensation]()  
+   AAAI, 2027  
+   Hui Zhou, Boyang Ren, **Yeyu Yan**, Chao Li, Yongquan Liang, Zhongying Zhao    
+2. [DSD-LLM: Enabling High-Fidelity 1-Bit Large Language Models via Differential Sparsity and Spectral-Decoupled Optimization]()  
    IEEE Transactions on Audio, Speech and Language Processing (TASL), 2026  
      Mingrun Wei, <strong>Yeyu Yan</strong>, Dong Wang
-2. [AceQuant: An Activation-Centric Framework for High-Fidelity Low-Bit Quantization of LLMs]()  
+3. [AceQuant: An Activation-Centric Framework for High-Fidelity Low-Bit Quantization of LLMs]()  
    IEEE Transactions on Audio, Speech and Language Processing (TASL), 2026  
      Mingrun Wei, <strong>Yeyu Yan</strong>, Dong Wang
-3. [Evolution-Consistent Dynamic Graph Condensation]()  
+4. [Evolution-Consistent Dynamic Graph Condensation]()  
    Pattern Recognition (PR), 2026  
      Dong Chen, Shuai Zheng, <strong>Yeyu Yan</strong>, Muhao Xu, Yao Zhao
-4. [Multi-Level Decoupled Trend Learning for GNN-Based Multivariate Time Series Prediction]()  
+5. [Multi-Level Decoupled Trend Learning for GNN-Based Multivariate Time Series Prediction]()  
    Pattern Recognition (PR), 2026  
      Shaohan Li, Zhenfeng Zhu, Youru Li, <strong>Yeyu Yan</strong>, Shuai Zheng, Pengyuan Li, Yan Zhuang, Yao Zhao
-5. [FedRAHi: Reliability-Aware Hierarchical Collaboration for Federated Graph Foundation Models]()   
+6. [FedRAHi: Reliability-Aware Hierarchical Collaboration for Federated Graph Foundation Models]()   
    KDD, 2026  
    Xiangkai Zhu, **Yeyu Yan**, Pengpeng Qiao, Tingrui Pei, Yanchun Li, Saiqin Long
-6. [Subspace-Aware Feature Reshaping for Open-Set Graph Class-Incremental Learning]()   
+7. [Subspace-Aware Feature Reshaping for Open-Set Graph Class-Incremental Learning]()   
    ICML, 2026  
    Weichao Zhang, Shuai Zheng, **Yeyu Yan**, Zhizhe Liu, Zhenfeng Zhu, Yao Zhao
-7. [Mitigating Dynamic Graph Distribution Shifts via Mixture of Variational Experts ]()  
+8. [Mitigating Dynamic Graph Distribution Shifts via Mixture of Variational Experts ]()  
    WWW, 2026  
    Qianyu Song, Chao Li, **Yeyu Yan**, Hui Zhou, Zhongying Zhao, Qingtian Zeng
-8. [Stage-Aware Graph Contrastive Learning with Node-oriented Mixture of Experts ]()  
+9. [Stage-Aware Graph Contrastive Learning with Node-oriented Mixture of Experts ]()  
    AAAI, 2026  
    Xiangkai Zhu, **Yeyu Yan**, Saiqin Long, Chao Li, Longsheng Su, Guanwen Chen
-9. [MPPQ: Enhancing Post-Training Quantization for LLMs via Mixed Supervision, Proxy Rounding, and Pre-Searching ](https://www.ijcai.org/proceedings/2025/920)  
+10. [MPPQ: Enhancing Post-Training Quantization for LLMs via Mixed Supervision, Proxy Rounding, and Pre-Searching ](https://www.ijcai.org/proceedings/2025/920)  
    IJCAI, 2025  
    Mingrun Wei, <strong>Yeyu Yan</strong>, Dong Wang
-10. [OpenFGL: A Comprehensive Benchmark for Federated Graph Learning ](https://www.vldb.org/pvldb/vol18/p1305-li.pdf)  
+11. [OpenFGL: A Comprehensive Benchmark for Federated Graph Learning ](https://www.vldb.org/pvldb/vol18/p1305-li.pdf)  
    VLDB, 2025   
    Xunkai Li, Yinlin Zhu, Boyang Pang, Guochen Yan, **Yeyu Yan**, Zening Li, Zhengyu Wu, Wentao Zhang, Rong-Hua Li, Guoren Wang
-11. [Adaptive Graph Filtering Neural Network for Graph Anomaly Detection ]()  
+12. [Adaptive Graph Filtering Neural Network for Graph Anomaly Detection ]()  
    IEEE Transactions on Network Science and Engineering (TNSE), 2025  
    Zhizhe Liu, Shuai Zheng, **Yeyu Yan**, Zhenfeng Zhu, Yao Zhao
-12. [NodeHGAE: Node-oriented Heterogeneous Graph Autoencoder](https://www.sciencedirect.com/science/article/pii/S0020025525005808)  
+13. [NodeHGAE: Node-oriented Heterogeneous Graph Autoencoder](https://www.sciencedirect.com/science/article/pii/S0020025525005808)  
    Information Sciences (INS), 2025  
    Xiangkai Zhu, Chao Li, <strong>Yeyu Yan</strong>, Zhongying Zhao, Hua Duan, Qingtian Zeng
-13. [Efficiently Harmonizing Information Sharing for Heterogeneous Graph Contrastive Learning ](https://www.sciencedirect.com/science/article/pii/S0031320325005333)  
+14. [Efficiently Harmonizing Information Sharing for Heterogeneous Graph Contrastive Learning ](https://www.sciencedirect.com/science/article/pii/S0031320325005333)  
    Pattern Recognition (PR), 2025  
    Xiangkai Zhu, Chao Li, <strong>Yeyu Yan</strong>, Jinhu Fu, Zhongying Zhao, Qingtian Zeng
-14. [MHGNN: Multi-view fusion based heterogeneous graph neural network ](https://link.springer.com/article/10.1007/s10489-024-05567-y)  
+15. [MHGNN: Multi-view fusion based heterogeneous graph neural network ](https://link.springer.com/article/10.1007/s10489-024-05567-y)  
      Applied Intelligence (APIN), 2024   
      Chao Li, Xiangkai Zhu, <strong>Yeyu Yan</strong>, Zhongying Zhao, Lingtao Su, Qingtian Zeng
-15. [Higher order heterogeneous graph neural network based on node attribute enhancement](https://www.sciencedirect.com/science/article/pii/S0957417423029068)   
+16. [Higher order heterogeneous graph neural network based on node attribute enhancement](https://www.sciencedirect.com/science/article/pii/S0957417423029068)   
        Expert Systems with Applications (ESWA), 2024  
        Chao Li, Jinhu Fu, <strong>Yeyu Yan</strong>, Zhongying Zhao, Qingtian Zeng
-16. [HetGNN-SF: Self-supervised learning on heterogeneous graph neural network via semantic strength and feature similarity](https://link.springer.com/article/10.1007/s10489-023-04612-6)  
+17. [HetGNN-SF: Self-supervised learning on heterogeneous graph neural network via semantic strength and feature similarity](https://link.springer.com/article/10.1007/s10489-023-04612-6)  
          Applied Intelligence (APIN), 2023  
          Chao Li, Xinming Liu, <strong>Yeyu Yan</strong>, Zhongying Zhao, Qingtian Zeng
-17. [Self-Supervised Heterogeneous Graph Neural Network Model Based on Collaborative Contrastive Learning of Topology Information and Attribute Information ](http://manu46.magtech.com.cn/Jweb_prai/EN/abstract/abstract12534.shtml#)  
+18. [Self-Supervised Heterogeneous Graph Neural Network Model Based on Collaborative Contrastive Learning of Topology Information and Attribute Information ](http://manu46.magtech.com.cn/Jweb_prai/EN/abstract/abstract12534.shtml#)  
          Pattern Recognition and Artificial Intelligence, 2023  
          Chao Li, Guoyi Sun, <strong>Yeyu Yan</strong>, Hua Duan, Qingtian Zeng
 
